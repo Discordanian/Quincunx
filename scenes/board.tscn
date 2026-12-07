@@ -20,12 +20,6 @@ outline_size = 1
 
 [node name="Board" type="Node2D" unique_id=1815125228]
 script = ExtResource("1_bw3vb")
-num_of_pins_per_row = 11
-num_of_pin_rows = 20
-distance_between_rows = 31
-seconds_per_ball = 1.4
-buckets = 11
-ball_count = 140
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1115102692]
 anchors_preset = 15
