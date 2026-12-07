@@ -4,16 +4,17 @@
 [ext_resource type="Script" uid="uid://dlovppff5p3do" path="res://scripts/ball.gd" id="1_cxlvu"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7s4qf"]
-friction = 0.52
-rough = true
-bounce = 0.29
+friction = 0.38
+bounce = 0.28
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ig7tw"]
-radius = 15.0
+radius = 13.5
 
 [node name="Ball" type="RigidBody2D" unique_id=1549937816]
 physics_material_override = SubResource("PhysicsMaterial_7s4qf")
 gravity_scale = 1.44
+contact_monitor = true
+max_contacts_reported = 16
 script = ExtResource("1_cxlvu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=781409430]
@@ -24,4 +25,3 @@ scale = Vector2(0.04, 0.04)
 texture = ExtResource("1_7s4qf")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
-[connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]
